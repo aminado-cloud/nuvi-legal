@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuvi — Политика конфиденциальности / Privacy Policy</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    background: #fafafa;
+    line-height: 1.7;
+    padding: 24px 16px;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+  .subtitle { color: #666; font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 18px; font-weight: 600; margin: 28px 0 12px; }
+  p { margin-bottom: 14px; font-size: 15px; }
+  ul { margin: 0 0 14px 20px; font-size: 15px; }
+  li { margin-bottom: 6px; }
+  .lang-toggle { text-align: right; margin-bottom: 16px; }
+  .lang-toggle a {
+    font-size: 14px; color: #4a7c59; text-decoration: none;
+    border: 1px solid #4a7c59; padding: 6px 14px; border-radius: 20px;
+  }
+  .section { display: none; }
+  .section.active { display: block; }
+  a { color: #4a7c59; }
+  .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e0e0e0; font-size: 13px; color: #888; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="lang-toggle">
+  <a href="#" onclick="toggleLang(); return false;" id="lang-btn">English</a>
+</div>
+
+<!-- ═══════════════ РУССКАЯ ВЕРСИЯ ═══════════════ -->
+<div id="ru" class="section active">
+
+<h1>Политика конфиденциальности</h1>
+<p class="subtitle">Дата вступления в силу: 20 апреля 2026 г.</p>
+
+<p>Nuvi — мобильное приложение для подсчёта калорий и нутриентов с использованием искусственного интеллекта. Эта политика описывает, какие данные мы собираем, как мы их используем и кому передаём.</p>
+
+<h2>1. Какие данные мы собираем</h2>
+<p>Для работы приложения мы собираем:</p>
+<ul>
+  <li><strong>Данные аккаунта</strong>: email, имя (если указано), идентификатор провайдера авторизации (Apple, Google, email).</li>
+  <li><strong>Профиль</strong>: вес, рост, возраст, пол, цель (похудение/набор/поддержание), диетические ограничения.</li>
+  <li><strong>Дневник питания</strong>: записи о приёмах пищи (название, калории, БЖУ, время), списки планов на неделю.</li>
+  <li><strong>Фотографии еды</strong>, сделанные через камеру приложения для распознавания ИИ.</li>
+  <li><strong>Состояние подписки</strong>: активна ли подписка, её тип и дата окончания.</li>
+</ul>
+
+<h2>2. Где и как мы храним данные</h2>
+<p>Nuvi использует гибридную модель хранения:</p>
+<ul>
+  <li><strong>Локально на устройстве</strong> (в зашифрованной базе Isar): полный дневник питания, планы, кэш.</li>
+  <li><strong>В Google Firebase</strong> (Firestore и Authentication, серверы Google): данные аккаунта, профиль и состояние подписки — чтобы восстановить доступ при переустановке или смене устройства.</li>
+</ul>
+<p>Передача данных между устройством и сервером происходит по HTTPS.</p>
+
+<h2>3. Обработка фотографий искусственным интеллектом</h2>
+<p>Когда вы фотографируете блюдо через приложение, фотография отправляется в Google Gemini API для распознавания еды и расчёта калорий/БЖУ. Google обрабатывает изображение согласно своей <a href="https://cloud.google.com/terms/data-processing-addendum" target="_blank">политике конфиденциальности данных</a>. Мы не сохраняем ваши фотографии на своих серверах дольше, чем это необходимо для получения результата распознавания.</p>
+
+<h2>4. Платежи</h2>
+<p>Оплата подписки обрабатывается Apple через App Store. Nuvi не получает и не хранит данные вашей банковской карты. Мы получаем от Apple только подтверждение активности подписки (идентификатор продукта, дата окончания).</p>
+
+<h2>5. Доступ к камере и фото</h2>
+<p>Nuvi запрашивает доступ к камере для съёмки блюд и к фото-библиотеке для выбора готовых снимков. Вы можете отозвать доступ в любой момент в настройках iOS.</p>
+
+<h2>6. Аналитика и отслеживание</h2>
+<p>Nuvi не использует сторонние SDK для рекламы, не отслеживает вашу активность вне приложения и не собирает рекламный идентификатор IDFA.</p>
+
+<h2>7. Передача данных третьим лицам</h2>
+<p>Мы передаём данные только следующим обработчикам, строго в объёме, необходимом для работы приложения:</p>
+<ul>
+  <li><strong>Google Firebase</strong> (Authentication, Firestore) — хранение аккаунта и профиля.</li>
+  <li><strong>Google Gemini API</strong> — распознавание фотографий еды.</li>
+  <li><strong>Apple</strong> (StoreKit, App Store) — обработка подписки.</li>
+</ul>
+<p>Мы не продаём и не передаём ваши данные в рекламных целях.</p>
+
+<h2>8. Удаление данных</h2>
+<p>Вы можете удалить аккаунт и все связанные данные прямо в приложении: <strong>Профиль → Удалить аккаунт</strong>. При этом:</p>
+<ul>
+  <li>Документ пользователя в Firestore удаляется немедленно;</li>
+  <li>Ваша учётная запись Firebase Authentication удаляется немедленно;</li>
+  <li>Локальная база на устройстве очищается;</li>
+  <li>Подписку необходимо отменить отдельно в настройках Apple ID.</li>
+</ul>
+
+<h2>9. Возраст пользователей</h2>
+<p>Nuvi не предназначено для детей младше 13 лет. Мы сознательно не собираем данные о детях. Если вам известно, что ребёнок предоставил нам свои данные, свяжитесь с нами — мы их удалим.</p>
+
+<h2>10. Изменения политики</h2>
+<p>Мы можем обновлять эту политику. Актуальная версия всегда доступна по этой ссылке с указанием даты последнего обновления.</p>
+
+<h2>11. Контакты</h2>
+<p>По вопросам конфиденциальности: <a href="mailto:doszhanamina@gmail.com">doszhanamina@gmail.com</a></p>
+
+</div>
+
+<!-- ═══════════════ ENGLISH VERSION ═══════════════ -->
+<div id="en" class="section">
+
+<h1>Privacy Policy</h1>
+<p class="subtitle">Effective date: April 20, 2026</p>
+
+<p>Nuvi is a mobile application for AI-powered calorie and nutrient tracking. This policy describes what data we collect, how we use it, and who we share it with.</p>
+
+<h2>1. Data We Collect</h2>
+<p>To operate the app, we collect:</p>
+<ul>
+  <li><strong>Account data</strong>: email, name (if provided), auth provider identifier (Apple, Google, email).</li>
+  <li><strong>Profile</strong>: weight, height, age, gender, goal (lose/gain/maintain), dietary restrictions.</li>
+  <li><strong>Food log</strong>: meal entries (name, calories, macros, timestamp), weekly meal plans.</li>
+  <li><strong>Food photos</strong> captured through the app's camera for AI recognition.</li>
+  <li><strong>Subscription state</strong>: whether a subscription is active, its type, expiry date.</li>
+</ul>
+
+<h2>2. Where and How We Store Data</h2>
+<p>Nuvi uses a hybrid storage model:</p>
+<ul>
+  <li><strong>Locally on your device</strong> (encrypted Isar database): complete food log, plans, cache.</li>
+  <li><strong>Google Firebase</strong> (Firestore and Authentication, on Google servers): account data, profile, and subscription state — so you can restore access after reinstall or on a new device.</li>
+</ul>
+<p>All data transfer between device and server uses HTTPS.</p>
+
+<h2>3. AI Photo Processing</h2>
+<p>When you take a photo of a dish through the app, the photo is sent to the Google Gemini API for food recognition and calorie/macro estimation. Google processes the image according to its <a href="https://cloud.google.com/terms/data-processing-addendum" target="_blank">data processing policy</a>. We do not retain your photos on our servers longer than necessary to return the recognition result.</p>
+
+<h2>4. Payments</h2>
+<p>Subscription payments are processed by Apple via the App Store. Nuvi does not receive or store your credit card details. We only receive from Apple confirmation of subscription activity (product identifier, expiration date).</p>
+
+<h2>5. Camera and Photo Access</h2>
+<p>Nuvi requests camera access to photograph meals and photo library access to pick existing images. You can revoke these permissions at any time in iOS Settings.</p>
+
+<h2>6. Analytics and Tracking</h2>
+<p>Nuvi does not use third-party advertising SDKs, does not track your activity outside the app, and does not collect the IDFA advertising identifier.</p>
+
+<h2>7. Third-Party Data Sharing</h2>
+<p>We share data only with the following processors, strictly to the extent required to operate the app:</p>
+<ul>
+  <li><strong>Google Firebase</strong> (Authentication, Firestore) — account and profile storage.</li>
+  <li><strong>Google Gemini API</strong> — food photo recognition.</li>
+  <li><strong>Apple</strong> (StoreKit, App Store) — subscription processing.</li>
+</ul>
+<p>We do not sell or share your data for advertising purposes.</p>
+
+<h2>8. Data Deletion</h2>
+<p>You can delete your account and all associated data directly inside the app: <strong>Profile → Delete account</strong>. Upon deletion:</p>
+<ul>
+  <li>Your Firestore user document is deleted immediately;</li>
+  <li>Your Firebase Authentication record is deleted immediately;</li>
+  <li>The local database on your device is cleared;</li>
+  <li>Your subscription must be cancelled separately in your Apple ID settings.</li>
+</ul>
+
+<h2>9. Age of Users</h2>
+<p>Nuvi is not intended for children under 13. We do not knowingly collect data from children. If you become aware that a child has provided us with their data, contact us and we will delete it.</p>
+
+<h2>10. Policy Changes</h2>
+<p>We may update this policy. The current version is always available at this URL with the date of the last update.</p>
+
+<h2>11. Contact</h2>
+<p>For privacy questions: <a href="mailto:doszhanamina@gmail.com">doszhanamina@gmail.com</a></p>
+
+</div>
+
+<div class="footer">
+  &copy; 2026 Nuvi. All rights reserved.
+</div>
+
+</div>
+
+<script>
+function toggleLang() {
+  const ru = document.getElementById('ru');
+  const en = document.getElementById('en');
+  const btn = document.getElementById('lang-btn');
+  if (ru.classList.contains('active')) {
+    ru.classList.remove('active');
+    en.classList.add('active');
+    btn.textContent = 'Русский';
+  } else {
+    en.classList.remove('active');
+    ru.classList.add('active');
+    btn.textContent = 'English';
+  }
+}
+</script>
+</body>
+</html>
